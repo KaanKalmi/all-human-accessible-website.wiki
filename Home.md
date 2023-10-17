@@ -6,3 +6,4 @@
 
 
 ### Snel Navigeren:
+* [Test resultaten](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-results)
