@@ -1,4 +1,5 @@
-# Dit zijn de test results van de site die ik heb gemaakt vorige sprint:
+**Dit zijn de test results van de site die ik heb gemaakt vorige sprint:**
+
 ## Lighthouse test:
 ![Schermafbeelding 2023-10-17 130742](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/50051abd-82b5-4b6c-a242-f5e84000cbaf)
 
