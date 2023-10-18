@@ -22,4 +22,13 @@
 ## Screen Reader test:
 * Moet nog gedaan worden.
 
+## Color contrast test:
+![Screenshot 2023-10-18 104556](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/be8fed56-8a18-45ac-b852-a61e7778616c)
+De tekst kleur in vergelijking met achtergrond kleur heeft een ratio van 2:1 dit is dus onder de minimum ratio. 
+
+Dit kan ik fixen door een andere combinatie van kleuren te nemen bijvoorbeeld donker grijs + licht groen.
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/1fb26d62-535b-4583-b837-aa6f28326bd2)
+
+
 
