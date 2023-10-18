@@ -26,7 +26,13 @@
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/224bf6a7-6a1c-461b-8597-af44018e1cc7)
 De tekst kleur in vergelijking met achtergrond kleur heeft een ratio van 2:1 dit is dus onder de minimum ratio. 
 
-Dit kan ik fixen door een andere combinatie van kleuren te nemen bijvoorbeeld donker grijs + licht groen, zie hieronder.
+Dit zorgt ervoor dat iedereen die kleurenblind of slechtziend zijn het slecht kunnen lezen.
+
+Dit kan ik fixen door een andere combinatie van kleuren te nemen bijvoorbeeld donker grijs + licht groen, want dit heeft een contrast ratio van 8:1. 
+
+Dit is boven de minimum van 4.5:1 (Level A). Ook voldoet het nog is aan de levels AA en AAA. 
+
+Zie hieronder.
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/1fb26d62-535b-4583-b837-aa6f28326bd2)
 
 
