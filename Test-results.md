@@ -40,5 +40,9 @@ Zie hieronder.
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/1fb26d62-535b-4583-b837-aa6f28326bd2)
 
+## Verbeter punten:
+Ik kan de kleur keuze veranderen naar Licht grijs + Donker groen, dit is een oplossing om de contrast goed te hebben.
+Of ik kies een donkerdere kleur groen als tekst.
 
+Daarnaast moet ik de typo fixen van h4 naar h3, want dan komt de lighthouse test terug met 100%.
 
