@@ -30,7 +30,9 @@ De tekst kleur in vergelijking met achtergrond kleur heeft een ratio van 2.3:1 d
 
 Dit zorgt ervoor dat iedereen die kleurenblind of slechtziend zijn het slecht kunnen lezen.
 
-Dit kan ik fixen door een andere combinatie van kleuren te nemen bijvoorbeeld donker grijs + licht groen, want dit heeft een contrast ratio van 8.6:1. 
+Dit kan ik fixen door een donkere variant te gebruiken van groen of door een andere combinatie van kleuren te nemen.
+
+Bijvoorbeeld donker grijs + licht groen, want dit heeft een contrast ratio van 8.6:1. 
 
 Dit is boven de minimum van 4.5:1 (Level A). Ook voldoet het nog is aan de levels AA en AAA. 
 
