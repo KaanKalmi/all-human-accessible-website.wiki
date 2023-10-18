@@ -16,4 +16,7 @@
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/9797b5a8-249f-4b17-967a-5b1d0055f36d)
 
-**Calculator page:**
+## Ontwerp 3:
+
+**Overview page:**
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/5b4b19c9-b04e-44a5-b97c-af17d8d83226)
