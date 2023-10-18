@@ -13,6 +13,6 @@
 ## ontwerp 2:
 
 **Overview page:**
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/44338a2a-fe4e-4d32-a4d9-4ccc58a84571)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/9797b5a8-249f-4b17-967a-5b1d0055f36d)
 
 **Calculator page:**
