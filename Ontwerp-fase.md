@@ -14,9 +14,11 @@
 
 **Overview page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/9797b5a8-249f-4b17-967a-5b1d0055f36d)
+![Schermafbeelding 2023-10-18 195957](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/efbe5103-0f93-44ff-be91-9aaabe2eb33f)
 
 ## Ontwerp 3:
 
 **Overview page:**
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/5b4b19c9-b04e-44a5-b97c-af17d8d83226)
+
+![Overview page Design 2](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ffba50a9-3efd-4521-9846-97c4cd210aca)
+
