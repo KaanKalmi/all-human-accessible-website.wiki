@@ -30,4 +30,4 @@
 
 **Overview page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ce36409a-c4d7-406c-bec7-08b18b994197)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/98d6cd86-9586-41fa-804d-6cd5f366090f)
