@@ -32,7 +32,7 @@ Ik heb hierbij een paar veranderingen gemaakt waardoor mensen die kleurenblind z
 
 **Overview page:**
 
-De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op klikt komt t grijze gedeelte te voorschijn, en als je klikt op de cirkel in het grijze gedeelte ga je naar de pagina van waar ik het informatie vandaan heb gehaald.
+De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op klikt komt t grijze gedeelte te voorschijn, en als je klikt op de READ MORE button in het grijze gedeelte ga je naar de pagina van waar ik het informatie vandaan heb gehaald.
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/4f271a08-5961-42ab-b30b-8caac2bd0a23)
 
