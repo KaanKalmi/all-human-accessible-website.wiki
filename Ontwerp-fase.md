@@ -47,7 +47,7 @@ De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op k
 
 **Logo design:**
 
-![Logo 1](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ad330a61-f800-449e-9b09-f9d4eef04311)
+![Logo 1](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/3b59199c-4cfb-40b4-ac5f-ce84dc66beaa)
 
 **Overview page:**
 
