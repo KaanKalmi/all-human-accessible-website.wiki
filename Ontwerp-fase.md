@@ -41,6 +41,10 @@ De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op k
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/98a4dc1d-db23-41a5-8895-af2fe2ca9c58)
 
 ## Ontwerp 5:
+**Color Palette:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/402d9ed0-3a7d-4b0b-b113-8b39b7118cb5)
+
 
 **Overview page:**
 
