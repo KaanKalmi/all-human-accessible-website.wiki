@@ -53,7 +53,7 @@ De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op k
 
 Werkt precies hetzelfde als Design 4
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ef689d3c-726e-43de-b501-952381cee206)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/99b33dd6-ba90-45ad-94b1-4fdbe900c400)
 
 **Calculator page:**
 
