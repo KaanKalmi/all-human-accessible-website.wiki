@@ -22,11 +22,13 @@
 
 ![Overview page Design 2](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ffba50a9-3efd-4521-9846-97c4cd210aca)
 
-**Caculator page:**
+**Calculator page:**
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/fd84f8d4-a6a8-4519-a143-fd3948535b18)
 
 ## Ontwerp 4:
+
+Ik heb hierbij een paar veranderingen gemaakt waardoor mensen die kleurenblind zijn nog steeds de site volledig kunnen gebruiken zonder problemen.
 
 **Overview page:**
 
