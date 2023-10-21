@@ -33,3 +33,7 @@
 De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op klikt komt t grijze gedeelte te voorschijn, en als je klikt op de cirkel in het grijze gedeelte ga je naar de pagina van waar ik het informatie vandaan heb gehaald.
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/bf06609d-6de0-47e0-923a-4cc0259fbc9e)
+
+**Calculator page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/006f88f8-d5ab-4879-be96-b1edc6838fbe)
