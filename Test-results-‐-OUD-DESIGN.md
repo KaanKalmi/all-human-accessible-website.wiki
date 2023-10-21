@@ -54,7 +54,3 @@ Hiervoor kreeg ik feedback van Berat, hij had als voorbeeld gegeven bij footprin
 
 Ook had Berat als feedback gegeven om meer context toe te voegen, dit zorgt ervoor dat de gebruiker direct weet wat wat is.
 
-# Test resultaten na nieuwe design:
-
-Kleuren contrast van achtergrond en tekst (header element)
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/cfedcefa-c8ce-4ca6-9c60-59b3759c7e0a)
