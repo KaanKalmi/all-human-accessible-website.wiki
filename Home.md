@@ -6,4 +6,7 @@
 
 
 ### Snel Navigeren:
-* [Test resultaten](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-results)
+* [Analyse](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Analyseren)
+* [Test OUD DESIGN](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-results-‐-OUD-DESIGN)
+* [Ontwerpen](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Ontwerp-fase)
+* [Test NIEUW DESIGN](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-resultaten‐-NIEUW-DESIGN)
