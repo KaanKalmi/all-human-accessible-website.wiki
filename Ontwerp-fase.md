@@ -36,4 +36,4 @@ De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op k
 
 **Calculator page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/4cc82f1e-2c63-49d4-ad55-5cda98492988)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/74a43e64-f457-4791-8b01-9308f0ec2020)
