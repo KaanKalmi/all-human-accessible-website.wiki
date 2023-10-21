@@ -47,16 +47,16 @@ De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op k
 
 **Logo design:**
 
-![Logo 1](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/7e156965-e476-4718-a361-766fbec3ae27)
+![Logo 1](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ad330a61-f800-449e-9b09-f9d4eef04311)
 
 **Overview page:**
 
 Werkt precies hetzelfde als Design 4
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/99b33dd6-ba90-45ad-94b1-4fdbe900c400)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/8a65bfb3-51ef-4768-a1ed-512ebb990889)
 
 **Calculator page:**
 
 Als je klikt op de knop met click for more info opent de section eronder met alle stakeholders apart+calculate knop
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/06a76dfc-e0b0-4f39-b807-fcc345a20c7f)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f1362e6c-4d74-4c8b-9110-61bae75c829c)
