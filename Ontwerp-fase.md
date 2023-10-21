@@ -39,3 +39,13 @@ De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op k
 **Calculator page:**
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/98a4dc1d-db23-41a5-8895-af2fe2ca9c58)
+
+## Ontwerp 5:
+
+**Overview page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/94d6412e-d622-4280-91ce-8d4c6d679358)
+
+**Calculator page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/487c3d47-0db2-4853-8245-ee5be1f8baaa)
