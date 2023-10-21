@@ -53,10 +53,10 @@ De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op k
 
 Werkt precies hetzelfde als Design 4
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/94d6412e-d622-4280-91ce-8d4c6d679358)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ef689d3c-726e-43de-b501-952381cee206)
 
 **Calculator page:**
 
 Als je klikt op de knop met click for more info opent de section eronder met alle stakeholders apart+calculate knop
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/487c3d47-0db2-4853-8245-ee5be1f8baaa)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/06a76dfc-e0b0-4f39-b807-fcc345a20c7f)
