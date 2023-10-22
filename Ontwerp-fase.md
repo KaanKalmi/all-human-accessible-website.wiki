@@ -64,9 +64,9 @@ Als je klikt op de knop met click for more info opent de section eronder met all
 
 ## Ontwerp 6:
 
-_Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook heb ik gekeken naar kleuren die energie besparend zijn op beeldschermen.
+_Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook heb ik gekeken naar kleuren die energie besparend zijn op beeldschermen._
 
-Dit design werkt precies hetzelfde als bij ontwerp 5_
+_Dit design werkt precies hetzelfde als bij ontwerp 5_
 
 **Color Palette:**
 
