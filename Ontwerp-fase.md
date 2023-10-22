@@ -60,3 +60,22 @@ Werkt precies hetzelfde als Design 4
 Als je klikt op de knop met click for more info opent de section eronder met alle stakeholders apart+calculate knop
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f1362e6c-4d74-4c8b-9110-61bae75c829c)
+
+
+## Ontwerp 6:
+
+_Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook heb ik gekeken naar kleuren die energie besparend zijn op beeldschermen.
+
+Dit design werkt precies hetzelfde als bij ontwerp 5_
+
+**Color Palette:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/5549890b-b9a0-4077-a69a-f9327f36f658)
+
+**Overview page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/5451ad25-1f61-478b-8b16-5805a62b784b)
+
+**Calculator page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/a4a11d3e-01f7-4f33-be6c-3f85acd22e31)
