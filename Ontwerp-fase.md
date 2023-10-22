@@ -74,8 +74,8 @@ _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
 **Overview page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/5451ad25-1f61-478b-8b16-5805a62b784b)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f1419954-7eeb-4b34-975f-4c2988613479)
 
 **Calculator page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/a4a11d3e-01f7-4f33-be6c-3f85acd22e31)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/d53fa3ae-4d61-4baf-86f1-1883c520fed7)
