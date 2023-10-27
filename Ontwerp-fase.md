@@ -78,4 +78,4 @@ _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
 **Calculator page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/d53fa3ae-4d61-4baf-86f1-1883c520fed7)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/a7ee559d-6154-48f1-9316-5a08bbcfbd0e)
