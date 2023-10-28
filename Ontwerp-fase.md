@@ -82,3 +82,17 @@ _Dit design werkt precies hetzelfde als bij ontwerp 5_
 **Calculator page:**
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/a7ee559d-6154-48f1-9316-5a08bbcfbd0e)
+
+## Ontwerp 7:
+
+**Overview page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f49cfd3f-2e21-404d-965d-da1c14d44638)
+
+**Calculator page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f49cfd3f-2e21-404d-965d-da1c14d44638)
+
+**Account page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/2565e306-18d8-43d6-8549-12e63af07faa)
