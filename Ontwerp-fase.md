@@ -68,6 +68,8 @@ _Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook he
 
 _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/74051f19-96c8-44a9-a821-dac59e55086a)
+
 **Color Palette:**
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/5549890b-b9a0-4077-a69a-f9327f36f658)
