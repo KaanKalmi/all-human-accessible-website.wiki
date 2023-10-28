@@ -85,6 +85,11 @@ _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
 ## Ontwerp 7:
 
+Ik heb hier gekozen voor een wat beter passende color palette en ook een wat betere design dat past bij de gegeven opdracht
+**color palette:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/db8ad782-e476-4996-9447-3574b0581a15)
+
 **Overview page:**
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f49cfd3f-2e21-404d-965d-da1c14d44638)
