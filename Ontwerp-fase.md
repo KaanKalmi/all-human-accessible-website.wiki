@@ -64,7 +64,7 @@ Als je klikt op de knop met click for more info opent de section eronder met all
 
 ## Ontwerp 6:
 
-_Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook heb ik gekeken naar kleuren die energie besparend zijn op beeldschermen._
+_Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook heb ik gekeken naar kleuren die energie besparend zijn op beeldschermen en heb daardoor ook gekozen voor wat meer energie besparende kleuren._
 
 _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
@@ -74,7 +74,7 @@ _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
 **Overview page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f1419954-7eeb-4b34-975f-4c2988613479)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/18ce4c68-01d2-4d67-8c00-924607955e5f)
 
 **Calculator page:**
 
