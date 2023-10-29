@@ -20,39 +20,14 @@
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/fd84f8d4-a6a8-4519-a143-fd3948535b18)
 
 ## Ontwerp 3:
-**Color Palette:**
-
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/402d9ed0-3a7d-4b0b-b113-8b39b7118cb5)
-
-**Logo design:**
-
-![Logo 1](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/7006e643-5734-449b-889f-c5a550603ad4)
-
-**Overview page:**
-
-Werkt precies hetzelfde als Design 4
-
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/8a65bfb3-51ef-4768-a1ed-512ebb990889)
-
-**Calculator page:**
-
-Als je klikt op de knop met click for more info opent de section eronder met alle stakeholders apart+calculate knop
-
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f1362e6c-4d74-4c8b-9110-61bae75c829c)
-
-
-## Ontwerp 4:
-
-_Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook heb ik gekeken naar kleuren die energie besparend zijn op beeldschermen en heb daardoor ook gekozen voor wat meer energie besparende kleuren._
-
-_Dit design werkt precies hetzelfde als bij ontwerp 5_
-
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/74051f19-96c8-44a9-a821-dac59e55086a)
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/6213192e-6147-4187-b381-bf8dd9319289)
 
 **Color Palette:**
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/5549890b-b9a0-4077-a69a-f9327f36f658)
+
+**Logo design:**
+
+![Logo 1](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/7006e643-5734-449b-889f-c5a550603ad4)
 
 **Overview page:**
 
@@ -62,7 +37,8 @@ _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/a7ee559d-6154-48f1-9316-5a08bbcfbd0e)
 
-## Ontwerp 5:
+
+## Ontwerp 4:
 
 Ik heb hier gekozen voor een wat beter passende color palette en ook een wat betere design dat past bij de gegeven opdracht
 
