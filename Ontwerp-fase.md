@@ -9,14 +9,7 @@
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/7366c428-be19-44ca-acf2-02f543db6244)
 
-
 ## Ontwerp 2:
-
-**Overview page:**
-
-![Schermafbeelding 2023-10-18 195957](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/efbe5103-0f93-44ff-be91-9aaabe2eb33f)
-
-## Ontwerp 3:
 
 **Overview page:**
 
@@ -26,21 +19,7 @@
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/fd84f8d4-a6a8-4519-a143-fd3948535b18)
 
-## Ontwerp 4:
-
-Ik heb hierbij een paar veranderingen gemaakt waardoor mensen die kleurenblind zijn nog steeds de site volledig kunnen gebruiken zonder problemen.
-
-**Overview page:**
-
-De zwarte cirkels met een i erin zijn interactieve elementen, dus als je er op klikt komt t grijze gedeelte te voorschijn, en als je klikt op de READ MORE button in het grijze gedeelte ga je naar de pagina van waar ik het informatie vandaan heb gehaald.
-
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/4f271a08-5961-42ab-b30b-8caac2bd0a23)
-
-**Calculator page:**
-
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/98a4dc1d-db23-41a5-8895-af2fe2ca9c58)
-
-## Ontwerp 5:
+## Ontwerp 3:
 **Color Palette:**
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/402d9ed0-3a7d-4b0b-b113-8b39b7118cb5)
@@ -62,7 +41,7 @@ Als je klikt op de knop met click for more info opent de section eronder met all
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f1362e6c-4d74-4c8b-9110-61bae75c829c)
 
 
-## Ontwerp 6:
+## Ontwerp 4:
 
 _Ik heb dit design getest en het werkt met alle soorten kleurenblindheid, ook heb ik gekeken naar kleuren die energie besparend zijn op beeldschermen en heb daardoor ook gekozen voor wat meer energie besparende kleuren._
 
@@ -83,7 +62,7 @@ _Dit design werkt precies hetzelfde als bij ontwerp 5_
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/a7ee559d-6154-48f1-9316-5a08bbcfbd0e)
 
-## Ontwerp 7:
+## Ontwerp 5:
 
 Ik heb hier gekozen voor een wat beter passende color palette en ook een wat betere design dat past bij de gegeven opdracht
 
