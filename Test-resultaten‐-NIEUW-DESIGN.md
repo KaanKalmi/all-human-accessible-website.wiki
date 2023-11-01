@@ -18,15 +18,15 @@
 
 * Protanomaly
 
-![Schermafbeelding 2023-10-22 183748](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/b07d640c-fe98-4dfb-8918-0db7e2286f98)
+![Schermafbeelding 2023-11-01 151723](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/36c7922d-ebe7-4473-a115-c167f86a893a)
 
 * Deuteranomaly
 
-![Schermafbeelding 2023-10-22 183743](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/81a628fa-3c82-4385-825b-1b952b67b39e)
+![Schermafbeelding 2023-11-01 151730](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/627a5b79-13f2-424e-a23a-e951b982cbad)
 
 * Tritanomaly
 
-![Schermafbeelding 2023-10-22 183739](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/7cb6363f-893d-459b-b256-0a3a25221270)
+![Schermafbeelding 2023-11-01 151736](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/2961cd3e-1b6e-41e6-95ce-abcff4dce84e)
 
 **Dichromatic view**
 
