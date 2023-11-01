@@ -32,12 +32,12 @@
 
 * Protanopia
 
-![Schermafbeelding 2023-10-22 184041](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/83944dc6-1da8-47a4-ac05-b8e345a8f439)
+![Schermafbeelding 2023-11-01 151833](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/b4a1cf3d-9afd-4274-87e1-227f7cecdbde)
 
 * Deuteranopia
 
-![Schermafbeelding 2023-10-22 184046](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/a009c52f-234b-4a70-8e70-20d9e20bfd17)
+![Schermafbeelding 2023-11-01 151839](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/23d1ab16-6d37-4ee1-a611-b0760ccfc4c0)
 
 * Tritanopia
 
-![Schermafbeelding 2023-10-22 184050](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/02bb0bbe-764a-42aa-aea9-866bc05e1950)
+![Schermafbeelding 2023-11-01 151846](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/ddcf4a45-b860-4d35-a2a9-0833f5c0bfbc)
