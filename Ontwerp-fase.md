@@ -50,9 +50,13 @@ Ik heb hier gekozen voor een wat beter passende color palette en ook een wat bet
 
 ![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/f49cfd3f-2e21-404d-965d-da1c14d44638)
 
+**Handprint status page:**
+
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/fcd5addf-3741-41f3-852e-3e5fa4c14f27)
+
 **Calculator page:**
 
-![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/0fbb4232-0ed4-4007-9030-1bd80f186a91)
+![image](https://github.com/KaanKalmi/all-human-accessible-website/assets/144000125/7c2fb6b4-8da2-4551-ac09-a661bf10d27d)
 
 **Account page:**
 
