@@ -1,5 +1,6 @@
 * [DoD`s](https://github.com/KaanKalmi/all-human-accessible-website/wiki/DoD)
 * [Test resultaten OUD](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-results-‐-OUD-DESIGN)
+* [Bronnen](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Bronnen)
 * [Analyse](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Analyseren)
 * [Ontwerpen](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Ontwerp-fase)
 * [Test resultaten NIEUW](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-resultaten‐-NIEUW-DESIGN)
