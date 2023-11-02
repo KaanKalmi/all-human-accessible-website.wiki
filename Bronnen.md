@@ -1,4 +1,4 @@
-# Gebruikte bronnen tijdens het maken van dit project:
+## Gebruikte bronnen tijdens het maken van dit project:
 
 * [A11YPROJECT-Accessibiliy design](https://uxdesign.cc/designing-for-accessibility-is-not-that-hard-c04cc4779d94)
 
