@@ -6,6 +6,6 @@
 
 * [SMASHING MAGAZINE-keyboard test basics](https://knowbility.org/blog/2018/keyboard-testing-basics/)
 
-*[A11YPROJECT-Fonts don`t matter](https://axesslab.com/fonts-dont-matter/)
+* [A11YPROJECT-Fonts don`t matter](https://axesslab.com/fonts-dont-matter/)
 
-*[A11YPROJECT-Alt texts](https://axesslab.com/alt-texts/)
+* [A11YPROJECT-Alt texts](https://axesslab.com/alt-texts/)
