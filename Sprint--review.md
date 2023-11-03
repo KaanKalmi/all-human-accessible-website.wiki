@@ -4,7 +4,13 @@
 
 ### Wat ik heb verbetert wat betreft toegankelijkheid:
 
-[Test resultaten ](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-resultaten‐-NIEUW-DESIGN)
+* [Test resultaten ](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-resultaten‐-NIEUW-DESIGN)
+
+Hier zie je dat ik de toeegankelijkheid voor kleurenblinde mensen heb gefixt dmv kleuren contrasten en wat meer passende kleuren voor alle kleurenblindheden.
+
+* [Analyse](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Analyseren)
+
+Hier zie je de feedback dat ik heb gekregen van de teams, docenten en opdrachtgever en hoe ik ze ga toepassen.
 
 ### Wat kon beter:
 
