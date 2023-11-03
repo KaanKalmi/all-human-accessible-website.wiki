@@ -2,6 +2,10 @@
 
 * [Design](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Ontwerp-fase#ontwerp-4)
 
+### Wat ik heb verbetert wat betreft toegankelijkheid:
+
+[Test resultaten ](https://github.com/KaanKalmi/all-human-accessible-website/wiki/Test-resultaten‐-NIEUW-DESIGN)
+
 ### Wat kon beter:
 
 * het zou beter zijn als ik 1 component of 2 componenten van de site volledig had uitgewerkt inplaats van alles, want nu is het een beetje slechter dan verwacht.
